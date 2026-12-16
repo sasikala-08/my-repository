@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pelluru Sasi Kala | Portfolio</title>
+<meta name="description" content="Portfolio of Pelluru Sasi Kala, Computer Science and Engineering student and aspiring software developer.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23b7a4ff'/><text x='32' y='42' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%230b1026'>SK</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">Sasi<span>Kala</span></a>
+  <button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a>
+    <a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+    <button id="theme" aria-label="Switch light or dark theme">◐</button>
+  </nav>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div>
+      <p class="eyebrow">Computer Science &amp; Engineering</p>
+      <h1 id="name"></h1>
+      <p class="role"><span id="typed"></span><i></i></p>
+      <p id="intro" class="lead"></p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View my projects</a>
+        <a class="btn" href="#contact">Get in touch</a>
+        <a class="btn" id="resume" download hidden>Download resume</a>
+      </div>
+    </div>
+    <div class="photo"><img id="photo" alt=""></div>
+  </section>
+
+  <section id="about"><h2>About Me</h2><p id="about-text" class="lead"></p><div id="stats" class="grid three"></div></section>
+  <section id="education"><h2>Education</h2><ol id="edu" class="timeline"></ol></section>
+  <section id="projects"><h2>Featured Projects</h2><div id="project-list" class="grid two"></div></section>
+  <section id="skills"><h2>Technical Skills</h2><div id="filters" class="filters"></div><div id="skill-list" class="chips"></div></section>
+  <section id="achievements"><h2>Certifications &amp; Achievements</h2><div id="ach" class="grid two"></div></section>
+
+  <section id="contact">
+    <h2>Let's Connect</h2>
+    <div class="grid two">
+      <div><p id="contact-msg" class="lead"></p><ul id="links" class="links"></ul></div>
+      <form id="form" class="card">
+        <label>Your name<input name="name" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn primary">Send email</button>
+        <small>This opens your email app with the message filled in.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>© <span id="year"></span> Pelluru Sasi Kala</footer>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
