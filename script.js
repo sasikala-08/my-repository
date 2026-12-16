@@ -6,8 +6,15 @@ const tags = list => list.map(t => `<span>${t}</span>`).join("");
 $("name").textContent = P.name;
 $("intro").textContent = P.intro;
 $("about-text").textContent = P.about;
-$("photo").src = P.photo;
-$("photo").alt = `Photo of ${P.name}`;
+const profileImage = $("photo");
+if (profileImage) {
+  profileImage.src = P.photo;
+  profileImage.alt = `Photo of ${P.name}`;
+  profileImage.onerror = () => {
+    profileImage.alt = "Profile photo could not be loaded";
+    profileImage.style.display = "none";
+  };
+}
 $("year").textContent = new Date().getFullYear();
 if (P.resume) { $("resume").href = P.resume; $("resume").hidden = false; }
 
