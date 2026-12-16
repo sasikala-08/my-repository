@@ -3,7 +3,7 @@ window.PORTFOLIO = {
   name: "Pelluru Sasi Kala",
   roles: ["Aspiring Software Developer", "Web Developer in the making", "Problem Solver"],
   intro: "I am passionate about technology, programming, and building practical solutions that make everyday tasks easier.",
-  photo: "assets/profile.jpg",
+  photo: "profile.jpg",
   resume: "", // Put your resume at assets/resume.pdf, then write "assets/resume.pdf" here to show a download button.
 
   about: "I am a Computer Science and Engineering student with a strong academic background and a keen interest in software development. I enjoy learning new technologies, solving problems, and developing web-based applications. My goal is to strengthen my technical skills and contribute to innovative projects that create real-world impact.",
